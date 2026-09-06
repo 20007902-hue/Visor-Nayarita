@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Visor Nayarita | Información que se ve, verdad que se comparte.</title>
+  <meta name="description" content="Visor Nayarita: información, noticias, investigación y análisis de Nayarit.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="home">
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Visor Nayarita">
+      <span class="brand-mark">VN</span>
+      <span><b>VISOR</b><strong>NAYARITA</strong></span>
+    </a>
+    <nav>
+      <a href="#inicio">Inicio</a><a href="#ultima-hora">Última hora</a>
+      <a href="#secciones">Secciones</a><a href="#facebook">Facebook</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="admin-link" href="admin.html">Administrar</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero wrap">
+  <div>
+    <p class="eyebrow">MEDIO DE COMUNICACIÓN • NAYARIT</p>
+    <h1>Información que se ve,<br><em>verdad que se comparte.</em></h1>
+    <p class="lead">Noticias, investigación y análisis con una mirada directa a lo que sucede en Nayarit.</p>
+    <a class="btn" href="#ultima-hora">Ver últimas noticias</a>
+  </div>
+  <div class="hero-card">
+    <span>VISOR</span><b>NAYARITA</b>
+    <small>PRENSA • DIGITAL • INVESTIGACIÓN • ANÁLISIS</small>
+  </div>
+</section>
+
+<section id="ultima-hora" class="section wrap">
+  <div class="section-head"><div><p class="eyebrow">ACTUALIDAD</p><h2>Última hora</h2></div><span id="newsCount"></span></div>
+  <div id="newsGrid" class="news-grid"></div>
+</section>
+
+<section id="secciones" class="section dark">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">EXPLORA</p><h2>Secciones</h2></div></div>
+    <div id="sectionGrid" class="section-grid"></div>
+  </div>
+</section>
+
+<section id="facebook" class="section wrap">
+  <div class="section-head"><div><p class="eyebrow">RED SOCIAL</p><h2>Síguenos en Facebook</h2></div></div>
+  <div class="facebook-box">
+    <div>
+      <h3>Visor Nayarita en Facebook</h3>
+      <p>Las publicaciones de nuestra página de Facebook se suman automáticamente a este portal. Síguenos también allá para no perderte nada.</p>
+      <a id="facebookBtn" class="btn" target="_blank" rel="noopener">Abrir Facebook</a>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <div class="wrap contact-inner">
+    <div><p class="eyebrow">VISOR NAYARITA</p><h2>Información que se ve,<br><em>verdad que se comparte.</em></h2></div>
+    <div id="contactoDatos"><p>contacto@visornayarita.com</p><p>311 123 4567</p><p>www.visornayarita.com</p></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="year"></span> Visor Nayarita</span><span>Medio de comunicación independiente</span></div></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

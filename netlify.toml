@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# Sincroniza con Facebook una vez por hora, de forma automática.
+# También puedes sincronizar a mano con el botón del panel.
+[functions."sync-facebook"]
+  schedule = "@hourly"

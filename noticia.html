@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Noticia | Visor Nayarita</title>
+  <meta name="description" content="Noticias, investigación y análisis de Nayarit.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="article">
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Visor Nayarita">
+      <span class="brand-mark">VN</span>
+      <span><b>VISOR</b><strong>NAYARITA</strong></span>
+    </a>
+    <nav><a href="index.html">Inicio</a><a href="index.html#ultima-hora">Última hora</a><a href="index.html#secciones">Secciones</a></nav>
+    <a class="admin-link" href="admin.html">Administrar</a>
+  </div>
+</header>
+
+<main class="wrap article-wrap">
+  <div id="articleLoading" class="article-loading">Cargando noticia…</div>
+  <article id="article" class="article" hidden>
+    <p class="eyebrow" id="aSection"></p>
+    <h1 id="aTitle"></h1>
+    <div class="article-meta">
+      <span id="aDate"></span>
+      <span>·</span>
+      <span id="aViews"></span>
+      <button id="shareBtn" class="btn small" type="button">Compartir</button>
+    </div>
+    <div id="aImage" class="article-img"></div>
+    <div id="aBody" class="article-body"></div>
+    <a class="btn" href="index.html#ultima-hora">← Volver a todas las noticias</a>
+  </article>
+
+  <section class="section" id="relacionadas">
+    <div class="section-head"><div><p class="eyebrow">SIGUE LEYENDO</p><h2>Relacionadas</h2></div></div>
+    <div id="relatedGrid" class="news-grid"></div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="year"></span> Visor Nayarita</span><span>Medio de comunicación independiente</span></div></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

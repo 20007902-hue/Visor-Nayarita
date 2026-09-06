@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Administración | Visor Nayarita</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-body">
+<header class="top"><div class="wrap nav"><a class="brand" href="index.html"><span class="brand-mark">VN</span><span><b>VISOR</b><strong>NAYARITA</strong></span></a><a class="admin-link" href="index.html">Ver sitio</a></div></header>
+
+<!-- ======= PANTALLA DE ACCESO ======= -->
+<main id="loginScreen" class="admin wrap" hidden>
+  <div class="login-card form-card">
+    <p class="eyebrow">PANEL DE ADMINISTRACIÓN</p>
+    <h1 id="loginTitle">Acceso restringido</h1>
+    <p id="loginHint" class="muted"></p>
+    <form id="loginForm">
+      <label>Usuario<input id="loginUser" autocomplete="username" required></label>
+      <label>Contraseña<input id="loginPass" type="password" autocomplete="current-password" required></label>
+      <div class="actions"><button class="btn" type="submit" id="loginBtn">Entrar</button></div>
+    </form>
+    <p id="loginError" class="error-msg" hidden>Usuario o contraseña incorrectos.</p>
+  </div>
+</main>
+
+<!-- ======= PANEL ======= -->
+<main id="panelScreen" class="admin wrap" hidden>
+  <div class="admin-title">
+    <div><p class="eyebrow">PANEL DE ADMINISTRACIÓN</p><h1>Administrar noticias</h1><p id="modeBadge" class="muted"></p></div>
+    <div class="admin-topbtns">
+      <button id="syncBtn" class="btn secondary" type="button">↻ Sincronizar Facebook</button>
+      <button id="newBtn" class="btn" type="button">+ Nueva noticia</button>
+      <button id="logoutBtn" class="btn secondary" type="button">Cerrar sesión</button>
+    </div>
+  </div>
+
+  <!-- Estadísticas -->
+  <div id="stats" class="stats-grid"></div>
+
+  <!-- Formulario de noticia -->
+  <form id="newsForm" class="form-card" hidden>
+    <div class="form-head"><h2 id="formTitle">Nueva noticia</h2><button type="button" id="cancelBtn" class="btn secondary">Cancelar</button></div>
+    <input type="hidden" id="editId">
+    <label>Título<input id="title" required maxlength="120"></label>
+    <div class="two">
+      <label>Sección<select id="section"></select></label>
+      <label>Fecha<input id="date" type="date" required></label>
+    </div>
+    <label>Imagen
+      <input id="image" placeholder="Pega una URL https://... o sube una foto abajo">
+      <input id="fileInput" type="file" accept="image/*" class="file-input">
+      <small class="muted" id="fileHint">Subir foto desde la computadora o el celular (máx. ~1.5 MB en modo demo).</small>
+    </label>
+    <label>Resumen (aparece en el portal)<textarea id="summary" rows="3" required maxlength="280"></textarea></label>
+    <label>Contenido completo (deja una línea en blanco entre párrafos)<textarea id="content" rows="12"></textarea></label>
+    <div class="actions"><button class="btn" type="submit">Guardar noticia</button></div>
+  </form>
+
+  <!-- Lista -->
+  <div class="admin-list"><h2>Noticias publicadas <span id="listCount"></span></h2><div id="adminNews"></div></div>
+</main>
+
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
