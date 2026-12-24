@@ -26,7 +26,7 @@ const CONFIG = {
     // útil para probar el diseño). Para el sitio real, siempre debe estar configurado:
     // crea un proyecto en supabase.com y pega aquí la URL del proyecto y la
     // "anon public key" (esta sí es pública y solo permite LEER noticias). Ver README.txt
-    url: "",
-    anonKey: ""
+    url: "https://pfgguditpyznccmbjvob.supabase.co",
+    anonKey: "sb_publishable_ilTKbDHMPER99UVgzmnglA_kBIAoXqv"
   }
 };
