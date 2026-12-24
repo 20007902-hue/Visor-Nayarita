@@ -31,7 +31,7 @@ async function supabaseFetch(path, opts){
     method: opts.method || "GET",
     headers: {
       "apikey": CONFIG.supabase.anonKey,
-      ...(CONFIG.supabase.anonKey.startsWith("sb_")?{}:{"Authorization":"Bearer "+CONFIG.supabase.anonKey}),),
+      ...(CONFIG.supabase.anonKey.startsWith("sb_")?{}:{"Authorization":"Bearer "+CONFIG.supabase.anonKey}),
       "Content-Type": "application/json",
       ...(opts.headers||{})
     },
