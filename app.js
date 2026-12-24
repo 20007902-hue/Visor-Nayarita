@@ -43,7 +43,7 @@ async function supabaseFetch(path, opts){
 
 async function getNews(){
   if(supabaseOn){
-    try{ const rows = await supabaseFetch("/rest/v1/noticias?select=id,fb_post_id,titulo,mensaje,imagen,enlace,seccion,publicado,created_at&publicado=eq.true&titulo=not.is.null&order=created_at.desc.nullslast,fecha.desc");
+    try{ const rows = await supabaseFetch("/rest/v1/noticias?select=id,fb_post_id,titulo,mensaje,imagen,enlace,seccion,publicado,created_at&publicado=eq.true&titulo=not.is.null&order=created_at.desc"); const news=(rows||[]).filter(r=>r.titulo&&String(r.titulo).trim()).map(r=>({id:String(r.id),titulo:r.titulo,seccion:r.seccion||"General",fecha:(r.created_at||"").slice(0,10),imagen:r.imagen||"",vistas:0,resumen:r.mensaje||"",contenido:r.mensaje||"",permalink:r.enlace||"",fuente:r.fb_post_id?"facebook":""})); if(news.length) return news; }catch(e){}
   }
   return JSON.parse(localStorage.getItem("vn_news") || "null") || demoNews;
 }
