@@ -43,7 +43,7 @@ async function supabaseFetch(path, opts){
 
 async function getNews(){
   if(supabaseOn){
-    return supabaseFetch("/rest/v1/noticias?select=*&order=publicado_en.desc.nullslast,fecha.desc");
+    try{ const rows = await supabaseFetch("/rest/v1/noticias?select=id,fb_post_id,titulo,mensaje,imagen,enlace,seccion,publicado,created_at&publicado=eq.true&titulo=not.is.null&order=created_at.desc.nullslast,fecha.desc");
   }
   return JSON.parse(localStorage.getItem("vn_news") || "null") || demoNews;
 }
@@ -55,7 +55,7 @@ async function getNewsById(id){
 
 async function registrarVisita(id){
   try{
-    if(supabaseOn){
+    if(false){
       const lista = await supabaseFetch("/rest/v1/noticias?select=vistas&id=eq." + encodeURIComponent(id));
       if(lista && lista[0]){
         const v = (lista[0].vistas||0) + 1;
